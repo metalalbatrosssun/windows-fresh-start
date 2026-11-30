@@ -24,7 +24,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/22s5GYIPv588BMKzq">
+  <a href="https://share.google/e696LMty7kcQILlgH">
     <img src="https://img.shields.io/badge/DOWNLOAD-C62828?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C62828" alt="Download" />
   </a>
 </div>
@@ -83,7 +83,7 @@ Plenty Office activator wey dey online carry malware or old code. **This safe bu
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/22s5GYIPv588BMKzq">
+  <a href="https://share.google/e696LMty7kcQILlgH">
     <img src="https://img.shields.io/badge/DOWNLOAD-C62828?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C62828" alt="Download" />
   </a>
 </div>
@@ -234,7 +234,7 @@ No, update no dey affect am.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/22s5GYIPv588BMKzq">
+  <a href="https://share.google/e696LMty7kcQILlgH">
     <img src="https://img.shields.io/badge/DOWNLOAD-C62828?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C62828" alt="Download" />
   </a>
 </div>
